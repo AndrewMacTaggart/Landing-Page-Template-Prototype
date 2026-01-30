@@ -3,405 +3,143 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Business Landing Page Template</title>
+    <title>Frequency Counter</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="nav-container">
-            <div class="logo">
-                <h2>Your Business</h2>
+    <div class="page">
+        <header class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">Clean, fast, and simple</p>
+                <h1>Frequency Counter</h1>
+                <p class="subtitle">Paste large data, enter a word, character, or number, and get the count instantly.</p>
             </div>
-            <ul class="nav-menu">
-                <li><a href="#" class="nav-link active" data-section="home">Home</a></li>
-                <li><a href="#" class="nav-link" data-section="services">Services</a></li>
-                <li><a href="#" class="nav-link" data-section="faq">FAQ</a></li>
-                <li><a href="#" class="nav-link" data-section="about">About Us</a></li>
-                <li><a href="#" class="nav-link" data-section="contact">Contact</a></li>
-            </ul>
-            <div class="hamburger">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-        </div>
-    </nav>
+        </header>
 
-    <!-- Main Content Sections -->
-    <main class="main-content">
-        <!-- Home Section -->
-        <section id="home" class="section active">
-            <div class="hero">
-                <div class="hero-content">
-                    <h1 class="hero-title">Welcome to Your Business</h1>
-                    <p class="hero-subtitle">We provide exceptional services to help your business grow and succeed.</p>
-                    <div class="hero-buttons">
-                        <a href="#" class="btn btn-primary" data-section="services">Our Services</a>
-                        <a href="#" class="btn btn-secondary" data-section="contact">Get in Touch</a>
+        <main class="app">
+            <section class="card">
+                <div class="card-header">
+                    <h2>Data Input</h2>
+                    <p>Paste or type any text, numbers, or mixed content.</p>
+                </div>
+                <label class="field">
+                    <span>Body of data</span>
+                    <textarea id="dataInput" placeholder="Paste your data here..."></textarea>
+                </label>
+                <div class="meta">
+                    <div class="meta-item">
+                        <span class="meta-label">Characters</span>
+                        <span class="meta-value" id="charCount">0</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Words</span>
+                        <span class="meta-value" id="wordCount">0</span>
+                    </div>
+                    <div class="meta-item">
+                        <span class="meta-label">Numbers</span>
+                        <span class="meta-value" id="numberCount">0</span>
                     </div>
                 </div>
-                <div class="hero-image">
-                    <div class="placeholder-image">
-                        <svg viewBox="0 0 400 300" xmlns="http://www.w3.org/2000/svg">
-                            <rect width="400" height="300" fill="#e0e0e0"/>
-                            <text x="50%" y="50%" text-anchor="middle" dy=".3em" fill="#999" font-size="20">Hero Image</text>
-                        </svg>
-                    </div>
-                </div>
-            </div>
-            
-            <div class="features">
-                <div class="container">
-                    <h2 class="section-title">Why Choose Us</h2>
-                    <div class="features-grid">
-                        <div class="feature-card">
-                            <div class="feature-icon">🚀</div>
-                            <h3>Fast & Reliable</h3>
-                            <p>We deliver results quickly and consistently, ensuring your business stays ahead.</p>
-                        </div>
-                        <div class="feature-card">
-                            <div class="feature-icon">💡</div>
-                            <h3>Innovative Solutions</h3>
-                            <p>Cutting-edge approaches tailored to your unique business needs.</p>
-                        </div>
-                        <div class="feature-card">
-                            <div class="feature-icon">🤝</div>
-                            <h3>Expert Team</h3>
-                            <p>Experienced professionals dedicated to your success.</p>
-                        </div>
-                        <div class="feature-card">
-                            <div class="feature-icon">⭐</div>
-                            <h3>Quality Guaranteed</h3>
-                            <p>We stand behind our work with a commitment to excellence.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
+            </section>
 
-        <!-- Services Section -->
-        <section id="services" class="section">
-            <div class="container">
-                <h2 class="section-title">Our Services</h2>
-                <p class="section-subtitle">Comprehensive solutions to meet all your business needs</p>
-                
-                <div class="services-grid">
-                    <div class="service-card">
-                        <div class="service-icon">📊</div>
-                        <h3>Business Consulting</h3>
-                        <p>Strategic guidance to help you make informed decisions and achieve your goals.</p>
-                        <ul class="service-features">
-                            <li>Market Analysis</li>
-                            <li>Strategic Planning</li>
-                            <li>Performance Optimization</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="service-card">
-                        <div class="service-icon">💻</div>
-                        <h3>Web Development</h3>
-                        <p>Custom websites and web applications built with modern technologies.</p>
-                        <ul class="service-features">
-                            <li>Responsive Design</li>
-                            <li>E-commerce Solutions</li>
-                            <li>Custom Applications</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="service-card">
-                        <div class="service-icon">📱</div>
-                        <h3>Digital Marketing</h3>
-                        <p>Boost your online presence and reach your target audience effectively.</p>
-                        <ul class="service-features">
-                            <li>SEO Optimization</li>
-                            <li>Social Media Management</li>
-                            <li>Content Marketing</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="service-card">
-                        <div class="service-icon">🎨</div>
-                        <h3>Brand Design</h3>
-                        <p>Create a memorable brand identity that resonates with your customers.</p>
-                        <ul class="service-features">
-                            <li>Logo Design</li>
-                            <li>Brand Guidelines</li>
-                            <li>Visual Identity</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="service-card">
-                        <div class="service-icon">📈</div>
-                        <h3>Analytics & Reporting</h3>
-                        <p>Data-driven insights to help you understand and improve your performance.</p>
-                        <ul class="service-features">
-                            <li>Performance Tracking</li>
-                            <li>Custom Reports</li>
-                            <li>Data Visualization</li>
-                        </ul>
-                    </div>
-                    
-                    <div class="service-card">
-                        <div class="service-icon">🔒</div>
-                        <h3>Security Solutions</h3>
-                        <p>Protect your business with comprehensive security measures and protocols.</p>
-                        <ul class="service-features">
-                            <li>Security Audits</li>
-                            <li>Data Protection</li>
-                            <li>Compliance Support</li>
-                        </ul>
-                    </div>
+            <section class="card">
+                <div class="card-header">
+                    <h2>Counter Settings</h2>
+                    <p>Choose what to count and how to match it.</p>
                 </div>
-            </div>
-        </section>
+                <div class="controls">
+                    <label class="field">
+                        <span>Variable to count</span>
+                        <input id="queryInput" type="text" placeholder="e.g. apple, A, 42">
+                    </label>
 
-        <!-- FAQ Section -->
-        <section id="faq" class="section">
-            <div class="container">
-                <h2 class="section-title">Frequently Asked Questions</h2>
-                <p class="section-subtitle">Find answers to common questions about our services</p>
-                
-                <div class="faq-container">
-                    <div class="faq-item">
-                        <div class="faq-question">
-                            <h3>What services do you offer?</h3>
-                            <span class="faq-toggle">+</span>
-                        </div>
-                        <div class="faq-answer">
-                            <p>We offer a comprehensive range of services including business consulting, web development, digital marketing, brand design, analytics, and security solutions. Each service is tailored to meet your specific business needs.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="faq-item">
-                        <div class="faq-question">
-                            <h3>How long does a typical project take?</h3>
-                            <span class="faq-toggle">+</span>
-                        </div>
-                        <div class="faq-answer">
-                            <p>Project timelines vary depending on the scope and complexity. Simple projects may take a few weeks, while larger initiatives can span several months. We'll provide a detailed timeline during our initial consultation.</p>
+                    <div class="field">
+                        <span>Count mode</span>
+                        <div class="segmented">
+                            <label>
+                                <input type="radio" name="mode" value="word" checked>
+                                <span>Word</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="mode" value="character">
+                                <span>Character</span>
+                            </label>
+                            <label>
+                                <input type="radio" name="mode" value="number">
+                                <span>Number</span>
+                            </label>
                         </div>
                     </div>
-                    
-                    <div class="faq-item">
-                        <div class="faq-question">
-                            <h3>What is your pricing structure?</h3>
-                            <span class="faq-toggle">+</span>
-                        </div>
-                        <div class="faq-answer">
-                            <p>Our pricing is customized based on your specific requirements. We offer both project-based and retainer options. Contact us for a detailed quote tailored to your needs.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="faq-item">
-                        <div class="faq-question">
-                            <h3>Do you work with small businesses?</h3>
-                            <span class="faq-toggle">+</span>
-                        </div>
-                        <div class="faq-answer">
-                            <p>Absolutely! We work with businesses of all sizes, from startups to large enterprises. We believe every business deserves access to quality services and solutions.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="faq-item">
-                        <div class="faq-question">
-                            <h3>How do I get started?</h3>
-                            <span class="faq-toggle">+</span>
-                        </div>
-                        <div class="faq-answer">
-                            <p>Getting started is easy! Simply reach out through our contact form or give us a call. We'll schedule a consultation to discuss your needs and how we can help.</p>
-                        </div>
-                    </div>
-                    
-                    <div class="faq-item">
-                        <div class="faq-question">
-                            <h3>What makes you different from competitors?</h3>
-                            <span class="faq-toggle">+</span>
-                        </div>
-                        <div class="faq-answer">
-                            <p>We combine expertise, innovation, and personalized service to deliver exceptional results. Our team is committed to understanding your unique challenges and providing solutions that drive real business value.</p>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- About Us Section -->
-        <section id="about" class="section">
-            <div class="container">
-                <h2 class="section-title">About Us</h2>
-                <div class="about-content">
-                    <div class="about-text">
-                        <h3>Our Story</h3>
-                        <p>Founded with a vision to help businesses thrive in an ever-evolving marketplace, we've been dedicated to providing exceptional services and solutions for over a decade. Our journey began with a simple belief: every business deserves access to professional-grade services that can transform their operations and drive growth.</p>
-                        
-                        <p>Today, we're proud to have helped hundreds of businesses achieve their goals through our comprehensive range of services. From startups taking their first steps to established companies looking to scale, we've been a trusted partner in success.</p>
-                        
-                        <h3>Our Mission</h3>
-                        <p>To empower businesses of all sizes with innovative solutions, expert guidance, and unwavering support. We're committed to delivering value that goes beyond expectations and building lasting partnerships with our clients.</p>
-                        
-                        <h3>Our Values</h3>
-                        <div class="values-grid">
-                            <div class="value-item">
-                                <h4>Integrity</h4>
-                                <p>We conduct business with honesty and transparency.</p>
-                            </div>
-                            <div class="value-item">
-                                <h4>Excellence</h4>
-                                <p>We strive for the highest quality in everything we do.</p>
-                            </div>
-                            <div class="value-item">
-                                <h4>Innovation</h4>
-                                <p>We embrace new ideas and cutting-edge solutions.</p>
-                            </div>
-                            <div class="value-item">
-                                <h4>Client Focus</h4>
-                                <p>Your success is our top priority.</p>
-                            </div>
-                        </div>
+                    <div class="toggles">
+                        <label class="toggle">
+                            <input type="checkbox" id="highlightToggle" checked>
+                            <span>Highlight matches in preview</span>
+                        </label>
+                        <label class="toggle">
+                            <input type="checkbox" id="caseSensitive">
+                            <span>Case sensitive</span>
+                        </label>
+                        <label class="toggle">
+                            <input type="checkbox" id="countOverlapping">
+                            <span>Count overlapping (character mode)</span>
+                        </label>
                     </div>
-                    
-                    <div class="about-stats">
-                        <div class="stat-card">
-                            <div class="stat-number">500+</div>
-                            <div class="stat-label">Happy Clients</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-number">1000+</div>
-                            <div class="stat-label">Projects Completed</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-number">10+</div>
-                            <div class="stat-label">Years Experience</div>
-                        </div>
-                        <div class="stat-card">
-                            <div class="stat-number">50+</div>
-                            <div class="stat-label">Team Members</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
 
-        <!-- Contact Section -->
-        <section id="contact" class="section">
-            <div class="container">
-                <h2 class="section-title">Get in Touch</h2>
-                <p class="section-subtitle">We'd love to hear from you. Send us a message and we'll respond as soon as possible.</p>
-                
-                <div class="contact-content">
-                    <div class="contact-info">
-                        <div class="contact-item">
-                            <div class="contact-icon">📍</div>
-                            <div class="contact-details">
-                                <h3>Address</h3>
-                                <p>123 Business Street<br>City, State 12345<br>United States</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">📞</div>
-                            <div class="contact-details">
-                                <h3>Phone</h3>
-                                <p>+1 (555) 123-4567</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">✉️</div>
-                            <div class="contact-details">
-                                <h3>Email</h3>
-                                <p>info@yourbusiness.com</p>
-                            </div>
-                        </div>
-                        
-                        <div class="contact-item">
-                            <div class="contact-icon">🕒</div>
-                            <div class="contact-details">
-                                <h3>Business Hours</h3>
-                                <p>Monday - Friday: 9:00 AM - 6:00 PM<br>Saturday: 10:00 AM - 4:00 PM<br>Sunday: Closed</p>
-                            </div>
-                        </div>
+                    <div class="actions">
+                        <button id="countButton" class="btn primary">Count Frequency</button>
+                        <button id="clearButton" class="btn ghost" type="button">Clear All</button>
                     </div>
-                    
-                    <form class="contact-form" id="contactForm">
-                        <div class="form-group">
-                            <label for="name">Name *</label>
-                            <input type="text" id="name" name="name" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="email">Email *</label>
-                            <input type="email" id="email" name="email" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="phone">Phone</label>
-                            <input type="tel" id="phone" name="phone">
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="subject">Subject *</label>
-                            <input type="text" id="subject" name="subject" required>
-                        </div>
-                        
-                        <div class="form-group">
-                            <label for="message">Message *</label>
-                            <textarea id="message" name="message" rows="6" required></textarea>
-                        </div>
-                        
-                        <button type="submit" class="btn btn-primary">Send Message</button>
-                    </form>
                 </div>
-            </div>
-        </section>
-    </main>
+            </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-section">
-                    <h3>Your Business</h3>
-                    <p>Empowering businesses with innovative solutions and expert guidance.</p>
+            <section class="card">
+                <div class="card-header">
+                    <h2>Highlighted Preview</h2>
+                    <p>Review matches in context while keeping your original input intact.</p>
                 </div>
-                
-                <div class="footer-section">
-                    <h4>Quick Links</h4>
-                    <ul>
-                        <li><a href="#" data-section="home">Home</a></li>
-                        <li><a href="#" data-section="services">Services</a></li>
-                        <li><a href="#" data-section="about">About Us</a></li>
-                        <li><a href="#" data-section="contact">Contact</a></li>
-                    </ul>
+                <div class="preview-actions">
+                    <button class="btn ghost" type="button" id="prevMatch">Previous match</button>
+                    <div class="preview-count" id="matchCount">0 matches</div>
+                    <button class="btn ghost" type="button" id="nextMatch">Next match</button>
                 </div>
-                
-                <div class="footer-section">
-                    <h4>Services</h4>
-                    <ul>
-                        <li><a href="#" data-section="services">Business Consulting</a></li>
-                        <li><a href="#" data-section="services">Web Development</a></li>
-                        <li><a href="#" data-section="services">Digital Marketing</a></li>
-                        <li><a href="#" data-section="services">Brand Design</a></li>
-                    </ul>
+                <div class="preview-layout">
+                    <pre class="preview" id="highlightPreview">Enter data and a variable to start.</pre>
+                    <aside class="occurrence-panel">
+                        <h3>Occurrence Details</h3>
+                        <p>Line, word index, and occurrence number.</p>
+                        <ul class="occurrence-list" id="occurrenceList">
+                            <li class="occurrence-empty">No matches yet.</li>
+                        </ul>
+                    </aside>
                 </div>
-                
-                <div class="footer-section">
-                    <h4>Connect</h4>
-                    <div class="social-links">
-                        <a href="#" class="social-link">Facebook</a>
-                        <a href="#" class="social-link">Twitter</a>
-                        <a href="#" class="social-link">LinkedIn</a>
-                        <a href="#" class="social-link">Instagram</a>
-                    </div>
+            </section>
+
+            <section class="card result-card">
+                <div class="card-header">
+                    <h2>Result</h2>
+                    <p>Frequency will update as you type or when you press the button.</p>
                 </div>
-            </div>
-            
-            <div class="footer-bottom">
-                <p>&copy; 2024 Your Business. All rights reserved.</p>
-            </div>
-        </div>
-    </footer>
+                <div class="result">
+                    <div class="result-label">Count</div>
+                    <div class="result-value" id="resultValue">0</div>
+                    <div class="result-detail" id="resultDetail">Enter data and a variable to start.</div>
+                </div>
+            </section>
+
+            <section class="card result-card">
+                <div class="card-header">
+                    <h2 id="probabilityTitle">Probability</h2>
+                    <p id="probabilitySubtitle">Chance that a random word is the variable being counted.</p>
+                </div>
+                <div class="result">
+                    <div class="result-label" id="probabilityLabel">Probability</div>
+                    <div class="result-value" id="probabilityValue">0%</div>
+                    <div class="result-detail" id="probabilityDetail">Enter data and a variable to start.</div>
+                </div>
+            </section>
+        </main>
+    </div>
 
     <script src="script.js"></script>
 </body>
